@@ -1,204 +1,5 @@
 {
   "canteen": {
-    "2026-12-04": {
-      "Mittagessen": [
-        {
-          "id": "12166277",
-          "item_id": "17549",
-          "recipe_id": "6356",
-          "description_de": "Wintergemüse | Graupen | Senfdressing",
-          "description_en": "Winter Vegetables | Pearl barley | Mustard Dressing",
-          "category": "COUNTER 1.1 Bowls_",
-          "price": "10.00",
-          "price_2": null,
-          "allergens": {
-            "gluten": "Glutenhaltiges Getreide",
-            "schalenfruchte": "Schalenfrüchte und Schalenfruchterzeugnisse",
-            "senf": "Senf und Senferzeugnisse",
-            "schwefel": "Schwefeldioxid und Sulfide"
-          },
-          "attributes": {
-            "vegetarisch": "Vegetarisch"
-          },
-          "nutrition": null,
-          "additives": null,
-          "co2_value": "283.00",
-          "co2_rating": "A",
-          "print_order": "0"
-        },
-        {
-          "id": "12166278",
-          "item_id": "17550",
-          "recipe_id": "8715",
-          "description_de": "Schweinefilet Berliner Art | Kartoffelstamp",
-          "description_en": "Pork Tenderloin Berlin Style | Mash",
-          "category": "COUNTER 2.1 Meat",
-          "price": "12.00",
-          "price_2": null,
-          "allergens": {
-            "gluten": "Glutenhaltiges Getreide",
-            "milch": "Milch und Milcherzeugnisse",
-            "sellerie": "Sellerie und Sellerieerzeugnisse",
-            "schwefel": "Schwefeldioxid und Sulfide",
-            "weizen": "Weizen"
-          },
-          "attributes": {
-            "schwein": "Schwein"
-          },
-          "nutrition": null,
-          "additives": [
-            {
-              "de": "Alkohol",
-              "en": "Alcohol"
-            }
-          ],
-          "co2_value": "3728.00",
-          "co2_rating": "D",
-          "print_order": "1"
-        },
-        {
-          "id": "12166279",
-          "item_id": "17552",
-          "recipe_id": "8525",
-          "description_de": "Seelachs | Bandnudeln | Tomatenpesto",
-          "description_en": "Pollock | Tagliatelle | Tomato Pesto",
-          "category": "COUNTER 3.1 Fish",
-          "price": "12.00",
-          "price_2": null,
-          "allergens": {
-            "gluten": "Glutenhaltiges Getreide",
-            "schalenfruchte": "Schalenfrüchte und Schalenfruchterzeugnisse",
-            "huhnerei": "Hühnerei und Hühnereierzeugnisse",
-            "fisch": "Fisch und Fischerzeugnisse",
-            "milch": "Milch und Milcherzeugnisse",
-            "schwefel": "Schwefeldioxid und Sulfide"
-          },
-          "attributes": "",
-          "nutrition": null,
-          "additives": [
-            {
-              "de": "Antioxidationsmittel",
-              "en": "Antioxidation"
-            }
-          ],
-          "co2_value": "1349.00",
-          "co2_rating": "B",
-          "print_order": "3"
-        },
-        {
-          "id": "12166280",
-          "item_id": "17554",
-          "recipe_id": "9634",
-          "description_de": "Polentagnocchi | Pilzrahm | Rosenkohl",
-          "description_en": "Polenta Gnocchi | Creamed Mushrooms | Brussel Sprouts",
-          "category": "COUNTER 4.1 Vegi",
-          "price": "9.50",
-          "price_2": null,
-          "allergens": {
-            "gluten": "Glutenhaltiges Getreide",
-            "schwefel": "Schwefeldioxid und Sulfide"
-          },
-          "attributes": {
-            "vegan": "Vegan",
-            "vegetarisch": "Vegetarisch"
-          },
-          "nutrition": null,
-          "additives": [
-            {
-              "de": "Alkohol",
-              "en": "Alcohol"
-            }
-          ],
-          "co2_value": "412.00",
-          "co2_rating": "A",
-          "print_order": "6"
-        }
-      ],
-      "Abendessen": [
-        {
-          "id": "12166281",
-          "item_id": "17558",
-          "recipe_id": "6356",
-          "description_de": "Wintergemüse | Graupen | Senfdressing",
-          "description_en": "Winter Vegetables | Pearl barley | Mustard Dressing",
-          "category": "DINNER BOWL_",
-          "price": "10.00",
-          "price_2": null,
-          "allergens": {
-            "gluten": "Glutenhaltiges Getreide",
-            "schalenfruchte": "Schalenfrüchte und Schalenfruchterzeugnisse",
-            "senf": "Senf und Senferzeugnisse",
-            "schwefel": "Schwefeldioxid und Sulfide"
-          },
-          "attributes": {
-            "vegetarisch": "Vegetarisch"
-          },
-          "nutrition": null,
-          "additives": null,
-          "co2_value": "283.00",
-          "co2_rating": "A",
-          "print_order": "10"
-        },
-        {
-          "id": "12166283",
-          "item_id": "17559",
-          "recipe_id": "8715",
-          "description_de": "Schweinefilet Berliner Art | Kartoffelstamp",
-          "description_en": "Pork Tenderloin Berlin Style | Mash",
-          "category": "DINNER Meat_17:00-19:00",
-          "price": "12.00",
-          "price_2": null,
-          "allergens": {
-            "gluten": "Glutenhaltiges Getreide",
-            "milch": "Milch und Milcherzeugnisse",
-            "sellerie": "Sellerie und Sellerieerzeugnisse",
-            "schwefel": "Schwefeldioxid und Sulfide",
-            "weizen": "Weizen"
-          },
-          "attributes": {
-            "schwein": "Schwein"
-          },
-          "nutrition": null,
-          "additives": [
-            {
-              "de": "Alkohol",
-              "en": "Alcohol"
-            }
-          ],
-          "co2_value": "3728.00",
-          "co2_rating": "D",
-          "print_order": "11"
-        },
-        {
-          "id": "12166285",
-          "item_id": "17561",
-          "recipe_id": "9634",
-          "description_de": "Polentagnocchi | Pilzrahm | Rosenkohl",
-          "description_en": "Polenta Gnocchi | Creamed Mushrooms | Brussel Sprouts",
-          "category": "DINNER Vegi/Vegan_17:00-19:00",
-          "price": "9.50",
-          "price_2": null,
-          "allergens": {
-            "gluten": "Glutenhaltiges Getreide",
-            "schwefel": "Schwefeldioxid und Sulfide"
-          },
-          "attributes": {
-            "vegan": "Vegan",
-            "vegetarisch": "Vegetarisch"
-          },
-          "nutrition": null,
-          "additives": [
-            {
-              "de": "Alkohol",
-              "en": "Alcohol"
-            }
-          ],
-          "co2_value": "412.00",
-          "co2_rating": "A",
-          "print_order": "13"
-        }
-      ]
-    },
     "2026-12-05": {
       "Abendessen": [
         {
@@ -1238,11 +1039,11 @@
     "2026-12-11": {
       "Mittagessen": [
         {
-          "id": "12311061",
+          "id": "12345649",
           "item_id": "17549",
           "recipe_id": "5651",
-          "description_de": "Rote-Bete-Falafel | Römersalat | Joghurt",
-          "description_en": "Beetroot falafel | Romaine lettuce | Yogurt",
+          "description_de": "Rote-Bete-Falafel | Cous Cous| Joghurt",
+          "description_en": "Beetroot falafel | Cous Cous | Yogurt",
           "category": "COUNTER 1.1 Bowls_",
           "price": "10.00",
           "price_2": null,
@@ -1273,7 +1074,7 @@
           "print_order": "0"
         },
         {
-          "id": "12311062",
+          "id": "12345650",
           "item_id": "17550",
           "recipe_id": "8650",
           "description_de": "Putensteak | Gnocchi | Kräuterbuttergemüse",
@@ -1301,7 +1102,7 @@
           "print_order": "1"
         },
         {
-          "id": "12311063",
+          "id": "12345651",
           "item_id": "17552",
           "recipe_id": "9371",
           "description_de": "Rotbarschfilet | Kohlrabigemüse | Kapernsauce",
@@ -1324,7 +1125,7 @@
           "print_order": "3"
         },
         {
-          "id": "12311064",
+          "id": "12345652",
           "item_id": "17554",
           "recipe_id": "7844",
           "description_de": "Pilz-Hamshuka | Sesamjoghurt | Pitabrot",
@@ -1351,11 +1152,11 @@
       ],
       "Abendessen": [
         {
-          "id": "12311065",
+          "id": "12345653",
           "item_id": "17558",
           "recipe_id": "5651",
-          "description_de": "Rote-Bete-Falafel | Römersalat | Joghurt",
-          "description_en": "Beetroot falafel | Romaine lettuce | Yogurt",
+          "description_de": "Rote-Bete-Falafel | Cous Cous| Joghurt",
+          "description_en": "Beetroot falafel | Cous Cous | Yogurt",
           "category": "DINNER BOWL_",
           "price": "10.00",
           "price_2": null,
@@ -1386,7 +1187,7 @@
           "print_order": "10"
         },
         {
-          "id": "12311067",
+          "id": "12345655",
           "item_id": "17559",
           "recipe_id": "8650",
           "description_de": "Putensteak | Gnocchi | Kräuterbuttergemüse",
@@ -1414,7 +1215,7 @@
           "print_order": "11"
         },
         {
-          "id": "12311069",
+          "id": "12345657",
           "item_id": "17561",
           "recipe_id": "7844",
           "description_de": "Pilz-Hamshuka | Sesamjoghurt | Pitabrot",
@@ -1443,13 +1244,13 @@
     "2026-12-12": {
       "Abendessen": [
         {
-          "id": "12311071",
+          "id": "12345659",
           "item_id": "17563",
           "recipe_id": "7553",
           "description_de": "Ente | Rotkohl | Serviettenknödel",
           "description_en": "Duck | Red Cabbage | Dumlings",
           "category": "LUNCH Meat_",
-          "price": "",
+          "price": "12.00",
           "price_2": null,
           "allergens": {
             "schalenfruchte": "Schalenfrüchte und Schalenfruchterzeugnisse",
@@ -1479,13 +1280,13 @@
           "print_order": "15"
         },
         {
-          "id": "12311073",
+          "id": "12345661",
           "item_id": "17564",
           "recipe_id": "8906",
-          "description_de": "Spargel-Ravioli | Schellfisch | Hollandaise",
-          "description_en": "Asparagus Ravioli | Haddock | Hollandaise Sauce",
+          "description_de": "Spargel-Ravioli | Schellfisch | Dillsauce",
+          "description_en": "Asparagus Ravioli | Haddock | Dill Sauce",
           "category": "LUNCH Fish_",
-          "price": "",
+          "price": "12.00",
           "price_2": null,
           "allergens": {
             "gluten": "Glutenhaltiges Getreide",
@@ -1502,13 +1303,13 @@
           "print_order": "16"
         },
         {
-          "id": "12311075",
+          "id": "12345663",
           "item_id": "17565",
           "recipe_id": "4630",
           "description_de": "Szegediner Tofu-Gulasch | Kartoffeln | Haferjoghurt",
           "description_en": "Szeged-style Tofu Goulash | Potatoes | Oat Yoghurt",
           "category": "LUNCH Vegi/Vegan_",
-          "price": "",
+          "price": "9.50",
           "price_2": null,
           "allergens": {
             "gluten": "Glutenhaltiges Getreide",
@@ -1533,7 +1334,7 @@
     "2026-12-13": {
       "Abendessen": [
         {
-          "id": "12311077",
+          "id": "12345665",
           "item_id": "17864",
           "recipe_id": "9028",
           "description_de": "Rahmgulasch | Fusilli | Salat",
@@ -1561,7 +1362,7 @@
           "print_order": "19"
         },
         {
-          "id": "12311080",
+          "id": "12345668",
           "item_id": "17865",
           "recipe_id": "7262",
           "description_de": "Backfisch | Kartoffelsalat | Zitronenmayo",
@@ -1600,7 +1401,7 @@
           "print_order": "20"
         },
         {
-          "id": "12311083",
+          "id": "12345671",
           "item_id": "17866",
           "recipe_id": "7979",
           "description_de": "Süßkartoffelgnocchi | Pilzrahm | Rucola",
@@ -1630,7 +1431,7 @@
       ],
       "Mittagessen": [
         {
-          "id": "12311078",
+          "id": "12345666",
           "item_id": "17864",
           "recipe_id": "9028",
           "description_de": "Rahmgulasch | Fusilli | Salat",
@@ -1658,7 +1459,7 @@
           "print_order": "19"
         },
         {
-          "id": "12311081",
+          "id": "12345669",
           "item_id": "17865",
           "recipe_id": "7262",
           "description_de": "Backfisch | Kartoffelsalat | Zitronenmayo",
@@ -1697,7 +1498,7 @@
           "print_order": "20"
         },
         {
-          "id": "12311084",
+          "id": "12345672",
           "item_id": "17866",
           "recipe_id": "7979",
           "description_de": "Süßkartoffelgnocchi | Pilzrahm | Rucola",
@@ -1729,7 +1530,7 @@
     "2026-12-14": {
       "Mittagessen": [
         {
-          "id": "12311086",
+          "id": "12345674",
           "item_id": "17549",
           "recipe_id": "7575",
           "description_de": "Chili-Pilze | Sesamgurken | Miso-Dressing",
@@ -1763,7 +1564,7 @@
           "print_order": "0"
         },
         {
-          "id": "12311087",
+          "id": "12345675",
           "item_id": "17550",
           "recipe_id": "7166",
           "description_de": "Fusilloni | Salsiccia | Balsamico",
@@ -1787,7 +1588,7 @@
           "print_order": "1"
         },
         {
-          "id": "12311088",
+          "id": "12345676",
           "item_id": "17552",
           "recipe_id": "5068",
           "description_de": "Lachsfilet | Wintergemüse | Dillsauce",
@@ -1810,7 +1611,7 @@
           "print_order": "3"
         },
         {
-          "id": "12311089",
+          "id": "12345677",
           "item_id": "17554",
           "recipe_id": "5163",
           "description_de": "Kartoffelcurry | Paprika | Joghurt",
@@ -1835,7 +1636,7 @@
       ],
       "Abendessen": [
         {
-          "id": "12311090",
+          "id": "12345678",
           "item_id": "17558",
           "recipe_id": "7575",
           "description_de": "Chili-Pilze | Sesamgurken | Miso-Dressing",
@@ -1869,7 +1670,7 @@
           "print_order": "10"
         },
         {
-          "id": "12311092",
+          "id": "12345680",
           "item_id": "17559",
           "recipe_id": "7166",
           "description_de": "Fusilloni | Salsiccia | Balsamico",
@@ -1893,7 +1694,7 @@
           "print_order": "11"
         },
         {
-          "id": "12311094",
+          "id": "12345682",
           "item_id": "17561",
           "recipe_id": "5163",
           "description_de": "Kartoffelcurry | Paprika | Joghurt",
@@ -1920,7 +1721,7 @@
     "2026-12-15": {
       "Mittagessen": [
         {
-          "id": "12311096",
+          "id": "12345684",
           "item_id": "17549",
           "recipe_id": "8210",
           "description_de": "Tandoori-Blumenkohl | Kichererbsen | Mandel-Raita",
@@ -1944,7 +1745,7 @@
           "print_order": "0"
         },
         {
-          "id": "12311097",
+          "id": "12345685",
           "item_id": "17550",
           "recipe_id": "7166",
           "description_de": "Fusilloni | Salsiccia | Balsamico",
@@ -1968,7 +1769,7 @@
           "print_order": "1"
         },
         {
-          "id": "12311098",
+          "id": "12345686",
           "item_id": "17552",
           "recipe_id": "5068",
           "description_de": "Lachsfilet | Wintergemüse | Dillsauce",
@@ -1991,7 +1792,7 @@
           "print_order": "3"
         },
         {
-          "id": "12311099",
+          "id": "12345687",
           "item_id": "17554",
           "recipe_id": "8567",
           "description_de": "Wurzelgemüse-Bolognese | Kastanien-Pesto | Strozzapreti*",
@@ -2016,7 +1817,7 @@
       ],
       "Abendessen": [
         {
-          "id": "12311100",
+          "id": "12345688",
           "item_id": "17558",
           "recipe_id": "8210",
           "description_de": "Tandoori-Blumenkohl | Kichererbsen | Mandel-Raita",
@@ -2040,7 +1841,7 @@
           "print_order": "10"
         },
         {
-          "id": "12311102",
+          "id": "12345690",
           "item_id": "17560",
           "recipe_id": "5068",
           "description_de": "Lachsfilet | Wintergemüse | Dillsauce",
@@ -2063,7 +1864,7 @@
           "print_order": "12"
         },
         {
-          "id": "12311104",
+          "id": "12345692",
           "item_id": "17561",
           "recipe_id": "8567",
           "description_de": "Wurzelgemüse-Bolognese | Kastanien-Pesto | Strozzapreti*",
@@ -2090,7 +1891,7 @@
     "2026-12-16": {
       "Mittagessen": [
         {
-          "id": "12311106",
+          "id": "12345694",
           "item_id": "17549",
           "recipe_id": "6353",
           "description_de": "Glasnudeln | Sesam-Huhn | Mango",
@@ -2112,7 +1913,7 @@
           "print_order": "0"
         },
         {
-          "id": "12311107",
+          "id": "12345695",
           "item_id": "17550",
           "recipe_id": "7166",
           "description_de": "Fusilloni | Salsiccia | Balsamico",
@@ -2136,7 +1937,7 @@
           "print_order": "1"
         },
         {
-          "id": "12311108",
+          "id": "12345696",
           "item_id": "17552",
           "recipe_id": "5068",
           "description_de": "Lachsfilet | Wintergemüse | Dillsauce",
@@ -2159,7 +1960,7 @@
           "print_order": "3"
         },
         {
-          "id": "12311109",
+          "id": "12345697",
           "item_id": "17554",
           "recipe_id": "9650",
           "description_de": "Ravioli | Hartkäse | eingelegte Tomaten | Champignons",
@@ -2194,7 +1995,7 @@
       ],
       "Abendessen": [
         {
-          "id": "12311110",
+          "id": "12345698",
           "item_id": "17558",
           "recipe_id": "6353",
           "description_de": "Glasnudeln | Sesam-Huhn | Mango",
@@ -2216,7 +2017,7 @@
           "print_order": "10"
         },
         {
-          "id": "12311112",
+          "id": "12345700",
           "item_id": "17559",
           "recipe_id": "7166",
           "description_de": "Fusilloni | Salsiccia | Balsamico",
@@ -2240,7 +2041,7 @@
           "print_order": "11"
         },
         {
-          "id": "12311114",
+          "id": "12345702",
           "item_id": "17561",
           "recipe_id": "9650",
           "description_de": "Ravioli | Hartkäse | eingelegte Tomaten | Champignons",
@@ -2277,7 +2078,7 @@
     "2026-12-17": {
       "Mittagessen": [
         {
-          "id": "12311116",
+          "id": "12345704",
           "item_id": "17549",
           "recipe_id": "8617",
           "description_de": "Vegane Kibbeh | Tomaten-Kreuzkümmel-Salat | Cacik",
@@ -2308,7 +2109,7 @@
           "print_order": "0"
         },
         {
-          "id": "12311117",
+          "id": "12345705",
           "item_id": "17552",
           "recipe_id": "5068",
           "description_de": "Lachsfilet | Wintergemüse | Dillsauce",
@@ -2331,7 +2132,7 @@
           "print_order": "3"
         },
         {
-          "id": "12311118",
+          "id": "12345706",
           "item_id": "17554",
           "recipe_id": "4545",
           "description_de": "Käsespätzle | Butterzwiebeln | Bunter Salat",
@@ -2361,7 +2162,7 @@
     "2026-12-18": {
       "Abendessen": [
         {
-          "id": "12311119",
+          "id": "12345707",
           "item_id": "17558",
           "recipe_id": "9223",
           "description_de": "Hoisin Rind | Spicy Gurken | Spiegelei",
@@ -2388,7 +2189,7 @@
           "print_order": "10"
         },
         {
-          "id": "12311121",
+          "id": "12345709",
           "item_id": "17560",
           "recipe_id": "5068",
           "description_de": "Lachsfilet | Wintergemüse | Dillsauce",
@@ -2411,7 +2212,7 @@
           "print_order": "12"
         },
         {
-          "id": "12311123",
+          "id": "12345711",
           "item_id": "17561",
           "recipe_id": "4476",
           "description_de": "Buchweizentaler | Hummus | Rucola",
@@ -2439,7 +2240,7 @@
     "2026-12-19": {
       "Abendessen": [
         {
-          "id": "12311125",
+          "id": "12345713",
           "item_id": "17563",
           "recipe_id": "3957",
           "description_de": "Kalbsfleischpflanzerl | Spitzkohl | Kartoffelmousseline",
@@ -2467,18 +2268,67 @@
           "co2_value": "3281.00",
           "co2_rating": "D",
           "print_order": "15"
+        },
+        {
+          "id": "12345715",
+          "item_id": "17564",
+          "recipe_id": "3813",
+          "description_de": "Zander | Bunte Linsen | Basilikumschaum",
+          "description_en": "Pike Perch | Lentils | Basil foam",
+          "category": "LUNCH Fish_",
+          "price": "",
+          "price_2": null,
+          "allergens": {
+            "fisch": "Fisch und Fischerzeugnisse",
+            "milch": "Milch und Milcherzeugnisse",
+            "sellerie": "Sellerie und Sellerieerzeugnisse",
+            "schwefel": "Schwefeldioxid und Sulfide"
+          },
+          "attributes": "",
+          "nutrition": null,
+          "additives": [
+            {
+              "de": "Konservierungsstoff",
+              "en": "Preservatives"
+            }
+          ],
+          "co2_value": "475.00",
+          "co2_rating": "A",
+          "print_order": "16"
+        },
+        {
+          "id": "12345717",
+          "item_id": "17565",
+          "recipe_id": "9330",
+          "description_de": "MushRoots | Rotes Thai Curry | Jasminreis",
+          "description_en": "MushRoots (Mushroom Dumplings) | Red Thai Curry | Jasmine Rice",
+          "category": "LUNCH Vegi/Vegan_",
+          "price": "",
+          "price_2": null,
+          "allergens": {
+            "sellerie": "Sellerie und Sellerieerzeugnisse"
+          },
+          "attributes": {
+            "vegan": "Vegan",
+            "vegetarisch": "Vegetarisch"
+          },
+          "nutrition": null,
+          "additives": null,
+          "co2_value": "639.00",
+          "co2_rating": "B",
+          "print_order": "17"
         }
       ]
     },
     "2026-12-20": {
       "Abendessen": [
         {
-          "id": "12311127",
-          "item_id": "17566",
+          "id": "12345719",
+          "item_id": "17864",
           "recipe_id": "6296",
           "description_de": "Bratwurst | Sauerkraut | Majoranjus",
           "description_en": "Bratwurst | Sauerkraut | Marjoram Jus",
-          "category": "LUNCH Classic_",
+          "category": "DINNER Meat _|",
           "price": "",
           "price_2": null,
           "allergens": {
@@ -2501,17 +2351,63 @@
           ],
           "co2_value": "783.00",
           "co2_rating": "B",
-          "print_order": "18"
+          "print_order": "19"
+        },
+        {
+          "id": "12345722",
+          "item_id": "17865",
+          "recipe_id": "8806",
+          "description_de": "Pasta Fussili | Lachs | Parmesan",
+          "description_en": "Pasta Fusilli | Flaked Salmon | Parmesan",
+          "category": "DINNER Fish _|",
+          "price": "",
+          "price_2": null,
+          "allergens": {
+            "gluten": "Glutenhaltiges Getreide",
+            "fisch": "Fisch und Fischerzeugnisse",
+            "milch": "Milch und Milcherzeugnisse"
+          },
+          "attributes": "",
+          "nutrition": null,
+          "additives": null,
+          "co2_value": "1117.00",
+          "co2_rating": "B",
+          "print_order": "20"
+        },
+        {
+          "id": "12345725",
+          "item_id": "17866",
+          "recipe_id": "7263",
+          "description_de": "Bulgurrisotto | Falafel | Paprika",
+          "description_en": "Bulgurrisotto | Falafel | Bell Pepper",
+          "category": "DINNER Vegi / Vegan_|",
+          "price": "",
+          "price_2": null,
+          "allergens": {
+            "gluten": "Glutenhaltiges Getreide",
+            "soja": "Soja und Sojaerzeugnisse",
+            "sellerie": "Sellerie und Sellerieerzeugnisse",
+            "weizen": "Weizen"
+          },
+          "attributes": {
+            "vegan": "Vegan",
+            "vegetarisch": "Vegetarisch"
+          },
+          "nutrition": null,
+          "additives": null,
+          "co2_value": "337.00",
+          "co2_rating": "A",
+          "print_order": "21"
         }
       ],
       "Mittagessen": [
         {
-          "id": "12311128",
-          "item_id": "17566",
+          "id": "12345720",
+          "item_id": "17864",
           "recipe_id": "6296",
           "description_de": "Bratwurst | Sauerkraut | Majoranjus",
           "description_en": "Bratwurst | Sauerkraut | Marjoram Jus",
-          "category": "LUNCH Classic_",
+          "category": "DINNER Meat _|",
           "price": "",
           "price_2": null,
           "allergens": {
@@ -2534,7 +2430,53 @@
           ],
           "co2_value": "783.00",
           "co2_rating": "B",
-          "print_order": "18"
+          "print_order": "19"
+        },
+        {
+          "id": "12345723",
+          "item_id": "17865",
+          "recipe_id": "8806",
+          "description_de": "Pasta Fussili | Lachs | Parmesan",
+          "description_en": "Pasta Fusilli | Flaked Salmon | Parmesan",
+          "category": "DINNER Fish _|",
+          "price": "",
+          "price_2": null,
+          "allergens": {
+            "gluten": "Glutenhaltiges Getreide",
+            "fisch": "Fisch und Fischerzeugnisse",
+            "milch": "Milch und Milcherzeugnisse"
+          },
+          "attributes": "",
+          "nutrition": null,
+          "additives": null,
+          "co2_value": "1117.00",
+          "co2_rating": "B",
+          "print_order": "20"
+        },
+        {
+          "id": "12345726",
+          "item_id": "17866",
+          "recipe_id": "7263",
+          "description_de": "Bulgurrisotto | Falafel | Paprika",
+          "description_en": "Bulgurrisotto | Falafel | Bell Pepper",
+          "category": "DINNER Vegi / Vegan_|",
+          "price": "",
+          "price_2": null,
+          "allergens": {
+            "gluten": "Glutenhaltiges Getreide",
+            "soja": "Soja und Sojaerzeugnisse",
+            "sellerie": "Sellerie und Sellerieerzeugnisse",
+            "weizen": "Weizen"
+          },
+          "attributes": {
+            "vegan": "Vegan",
+            "vegetarisch": "Vegetarisch"
+          },
+          "nutrition": null,
+          "additives": null,
+          "co2_value": "337.00",
+          "co2_rating": "A",
+          "print_order": "21"
         }
       ]
     }
