@@ -1,183 +1,5 @@
 {
   "canteen": {
-    "2026-12-16": {
-      "Mittagessen": [
-        {
-          "id": "12439942",
-          "item_id": "17549",
-          "recipe_id": "6353",
-          "description_de": "Glasnudeln | Sesam-Huhn | Mango",
-          "description_en": "Glass Noodles | Sesame Chicken | Mango",
-          "category": "COUNTER 1.1 Bowls_",
-          "price": "11.00",
-          "price_2": null,
-          "allergens": {
-            "gluten": "Glutenhaltiges Getreide",
-            "soja": "Soja und Sojaerzeugnisse",
-            "erdnuss": "Erdnüsse und Erdnusserzeugnisse",
-            "sesam": "Sesamsamen und Sesamsamenerzeugnisse"
-          },
-          "attributes": "",
-          "nutrition": null,
-          "additives": null,
-          "co2_value": "877.00",
-          "co2_rating": "B",
-          "print_order": "5"
-        },
-        {
-          "id": "12439943",
-          "item_id": "17550",
-          "recipe_id": "7166",
-          "description_de": "Fusilloni | Salsiccia | Balsamico",
-          "description_en": "Fusilloni | Salsiccia | Balsamico",
-          "category": "COUNTER 2.1 Meat",
-          "price": "12.00",
-          "price_2": null,
-          "allergens": {
-            "gluten": "Glutenhaltiges Getreide",
-            "huhnerei": "Hühnerei und Hühnereierzeugnisse",
-            "milch": "Milch und Milcherzeugnisse",
-            "sellerie": "Sellerie und Sellerieerzeugnisse"
-          },
-          "attributes": {
-            "schwein": "Schwein"
-          },
-          "nutrition": null,
-          "additives": null,
-          "co2_value": "1001.00",
-          "co2_rating": "B",
-          "print_order": "6"
-        },
-        {
-          "id": "12439944",
-          "item_id": "17552",
-          "recipe_id": "5068",
-          "description_de": "Lachsfilet | Wintergemüse | Dillsauce",
-          "description_en": "Salmon Fillet | Winter Vegetables | Dill Sauce",
-          "category": "COUNTER 3.1 Fish",
-          "price": "12.00",
-          "price_2": null,
-          "allergens": {
-            "gluten": "Glutenhaltiges Getreide",
-            "fisch": "Fisch und Fischerzeugnisse",
-            "soja": "Soja und Sojaerzeugnisse",
-            "milch": "Milch und Milcherzeugnisse",
-            "sellerie": "Sellerie und Sellerieerzeugnisse",
-            "weizen": "Weizen"
-          },
-          "attributes": "",
-          "nutrition": null,
-          "additives": null,
-          "co2_value": "1048.00",
-          "co2_rating": "B",
-          "print_order": "7"
-        },
-        {
-          "id": "12439945",
-          "item_id": "17554",
-          "recipe_id": "9650",
-          "description_de": "Ravioli | eingelegte Tomaten | Champignons",
-          "description_en": "Ravioli | Marinated Tomatoes | Mushrooms",
-          "category": "COUNTER 4.1 Vegi",
-          "price": "11.00",
-          "price_2": null,
-          "allergens": {
-            "gluten": "Glutenhaltiges Getreide",
-            "schwefel": "Schwefeldioxid und Sulfide"
-          },
-          "attributes": {
-            "vegan": "Vegan",
-            "vegetarisch": "Vegetarisch"
-          },
-          "nutrition": null,
-          "additives": [
-            {
-              "de": "Antioxidationsmittel",
-              "en": "Antioxidation"
-            }
-          ],
-          "co2_value": "755.00",
-          "co2_rating": "A",
-          "print_order": "8"
-        }
-      ],
-      "Abendessen": [
-        {
-          "id": "12439946",
-          "item_id": "17558",
-          "recipe_id": "6353",
-          "description_de": "Glasnudeln | Sesam-Huhn | Mango",
-          "description_en": "Glass noodles | Sesame Chicken | Mango",
-          "category": "DINNER BOWL_",
-          "price": "11.00",
-          "price_2": null,
-          "allergens": {
-            "gluten": "Glutenhaltiges Getreide",
-            "soja": "Soja und Sojaerzeugnisse",
-            "erdnuss": "Erdnüsse und Erdnusserzeugnisse",
-            "sesam": "Sesamsamen und Sesamsamenerzeugnisse"
-          },
-          "attributes": "",
-          "nutrition": null,
-          "additives": null,
-          "co2_value": "877.00",
-          "co2_rating": "B",
-          "print_order": "10"
-        },
-        {
-          "id": "12439948",
-          "item_id": "17559",
-          "recipe_id": "7166",
-          "description_de": "Fusilloni | Salsiccia | Balsamico",
-          "description_en": "Fusilloni | Salsiccia | Grana Padano",
-          "category": "DINNER Meat_17:00-19:00",
-          "price": "12.00",
-          "price_2": null,
-          "allergens": {
-            "gluten": "Glutenhaltiges Getreide",
-            "huhnerei": "Hühnerei und Hühnereierzeugnisse",
-            "milch": "Milch und Milcherzeugnisse",
-            "sellerie": "Sellerie und Sellerieerzeugnisse"
-          },
-          "attributes": {
-            "schwein": "Schwein"
-          },
-          "nutrition": null,
-          "additives": null,
-          "co2_value": "1001.00",
-          "co2_rating": "B",
-          "print_order": "11"
-        },
-        {
-          "id": "12439950",
-          "item_id": "17561",
-          "recipe_id": "9650",
-          "description_de": "Ravioli | eingelegte Tomaten | Champignons",
-          "description_en": "Ravioli | Marinated Tomatoes | Mushrooms",
-          "category": "DINNER Vegi/Vegan_17:00-19:00",
-          "price": "11.00",
-          "price_2": null,
-          "allergens": {
-            "gluten": "Glutenhaltiges Getreide",
-            "schwefel": "Schwefeldioxid und Sulfide"
-          },
-          "attributes": {
-            "vegan": "Vegan",
-            "vegetarisch": "Vegetarisch"
-          },
-          "nutrition": null,
-          "additives": [
-            {
-              "de": "Antioxidationsmittel",
-              "en": "Antioxidation"
-            }
-          ],
-          "co2_value": "755.00",
-          "co2_rating": "A",
-          "print_order": "13"
-        }
-      ]
-    },
     "2026-12-17": {
       "Mittagessen": [
         {
@@ -587,7 +409,7 @@
     "2027-01-04": {
       "Mittagessen": [
         {
-          "id": "12553739",
+          "id": "12577673",
           "item_id": "17549",
           "recipe_id": "8340",
           "description_de": "Blumenkohl-Falafel | Rote-Bete-Hummus | Sesamjoghurt",
@@ -616,7 +438,7 @@
           "print_order": "0"
         },
         {
-          "id": "12553740",
+          "id": "12577674",
           "item_id": "17550",
           "recipe_id": "9300",
           "description_de": "Bolognese | Tagliatelle | Parmesan",
@@ -648,7 +470,7 @@
           "print_order": "1"
         },
         {
-          "id": "12553741",
+          "id": "12577675",
           "item_id": "17552",
           "recipe_id": "2931",
           "description_de": "Zander | Kohlrabi-Gemüse | Kapernsauce",
@@ -669,7 +491,7 @@
           "print_order": "2"
         },
         {
-          "id": "12553742",
+          "id": "12577676",
           "item_id": "17554",
           "recipe_id": "4448",
           "description_de": "Mung Dal | Zucchini | Rote Zwiebeln",
@@ -693,7 +515,7 @@
       ],
       "Abendessen": [
         {
-          "id": "12553743",
+          "id": "12577677",
           "item_id": "17558",
           "recipe_id": "8340",
           "description_de": "Blumenkohl-Falafel | Rote-Bete-Hummus | Sesamjoghurt",
@@ -722,7 +544,7 @@
           "print_order": "5"
         },
         {
-          "id": "12553745",
+          "id": "12577679",
           "item_id": "17559",
           "recipe_id": "9300",
           "description_de": "Bolognese | Tagliatelle | Parmesan",
@@ -754,7 +576,7 @@
           "print_order": "6"
         },
         {
-          "id": "12553747",
+          "id": "12577681",
           "item_id": "17561",
           "recipe_id": "4448",
           "description_de": "Mung Dal | Zucchini | Rote Zwiebeln",
@@ -780,7 +602,7 @@
     "2027-01-05": {
       "Mittagessen": [
         {
-          "id": "12553749",
+          "id": "12577683",
           "item_id": "17549",
           "recipe_id": "9652",
           "description_de": "Winterbrotsalat | Wurzelgemüse | Veganer Feta",
@@ -810,7 +632,7 @@
           "print_order": "0"
         },
         {
-          "id": "12553750",
+          "id": "12577684",
           "item_id": "17550",
           "recipe_id": "9300",
           "description_de": "Bolognese | Tagliatelle | Parmesan",
@@ -842,7 +664,7 @@
           "print_order": "1"
         },
         {
-          "id": "12553751",
+          "id": "12577685",
           "item_id": "17552",
           "recipe_id": "2931",
           "description_de": "Zander | Kohlrabi-Gemüse | Kapernsauce",
@@ -863,7 +685,7 @@
           "print_order": "2"
         },
         {
-          "id": "12553752",
+          "id": "12577686",
           "item_id": "17554",
           "recipe_id": "9089",
           "description_de": "Maple-Miso-Süßkartoffel | Tofu | Grünkohl",
@@ -889,7 +711,7 @@
       ],
       "Abendessen": [
         {
-          "id": "12553753",
+          "id": "12577687",
           "item_id": "17558",
           "recipe_id": "9652",
           "description_de": "Winterbrotsalat | Wurzelgemüse | Veganer Feta",
@@ -919,7 +741,7 @@
           "print_order": "5"
         },
         {
-          "id": "12553755",
+          "id": "12577689",
           "item_id": "17560",
           "recipe_id": "2931",
           "description_de": "Zander | Kohlrabi-Gemüse | Kapernsauce",
@@ -940,7 +762,7 @@
           "print_order": "7"
         },
         {
-          "id": "12553757",
+          "id": "12577691",
           "item_id": "17561",
           "recipe_id": "9089",
           "description_de": "Maple-Miso-Süßkartoffel | Tofu | Grünkohl",
@@ -968,7 +790,7 @@
     "2027-01-06": {
       "Mittagessen": [
         {
-          "id": "12553759",
+          "id": "12577693",
           "item_id": "17549",
           "recipe_id": "8210",
           "description_de": "Tandoori-Blumenkohl | Kichererbsen | Mandel-Raita",
@@ -992,7 +814,7 @@
           "print_order": "0"
         },
         {
-          "id": "12553760",
+          "id": "12577694",
           "item_id": "17550",
           "recipe_id": "9300",
           "description_de": "Bolognese | Tagliatelle | Parmesan",
@@ -1024,7 +846,7 @@
           "print_order": "1"
         },
         {
-          "id": "12553761",
+          "id": "12577695",
           "item_id": "17552",
           "recipe_id": "2931",
           "description_de": "Zander | Kohlrabi-Gemüse | Kapernsauce",
@@ -1045,7 +867,7 @@
           "print_order": "2"
         },
         {
-          "id": "12553762",
+          "id": "12577696",
           "item_id": "17554",
           "recipe_id": "2987",
           "description_de": "Gemüsecurry | Kohlrabi | Romanesco*",
@@ -1081,7 +903,7 @@
       ],
       "Abendessen": [
         {
-          "id": "12553763",
+          "id": "12577697",
           "item_id": "17558",
           "recipe_id": "8210",
           "description_de": "Tandoori-Blumenkohl | Kichererbsen | Mandel-Raita",
@@ -1105,7 +927,7 @@
           "print_order": "5"
         },
         {
-          "id": "12553765",
+          "id": "12577699",
           "item_id": "17559",
           "recipe_id": "9300",
           "description_de": "Bolognese | Tagliatelle | Parmesan",
@@ -1137,7 +959,7 @@
           "print_order": "6"
         },
         {
-          "id": "12553767",
+          "id": "12577701",
           "item_id": "17561",
           "recipe_id": "2987",
           "description_de": "Gemüsecurry | Kohlrabi | Romanesco*",
@@ -1167,6 +989,234 @@
             }
           ],
           "co2_value": "622.00",
+          "co2_rating": "B",
+          "print_order": "8"
+        }
+      ]
+    },
+    "2027-01-07": {
+      "Mittagessen": [
+        {
+          "id": "12577703",
+          "item_id": "17549",
+          "recipe_id": "8703",
+          "description_de": "Vegane Bibimbap | Sojasprossen | Zucchini",
+          "description_en": "Vegan Bibimbap | Soybean Sprouts | Zucchini",
+          "category": "COUNTER 1.1 Bowls_",
+          "price": "",
+          "price_2": null,
+          "allergens": {
+            "gluten": "Glutenhaltiges Getreide",
+            "soja": "Soja und Sojaerzeugnisse",
+            "sesam": "Sesamsamen und Sesamsamenerzeugnisse",
+            "schwefel": "Schwefeldioxid und Sulfide"
+          },
+          "attributes": {
+            "veganuary": "Veganuary"
+          },
+          "nutrition": null,
+          "additives": [
+            {
+              "de": "Süßungsmittel",
+              "en": "Sweetener"
+            },
+            {
+              "de": "Phenylalaninquelle",
+              "en": "Phenylalanine"
+            },
+            {
+              "de": "Konservierungsstoff",
+              "en": "Preservatives"
+            },
+            {
+              "de": "Alkohol",
+              "en": "Alcohol"
+            }
+          ],
+          "co2_value": "816.00",
+          "co2_rating": "A",
+          "print_order": "0"
+        },
+        {
+          "id": "12577704",
+          "item_id": "17550",
+          "recipe_id": "9300",
+          "description_de": "Bolognese | Tagliatelle | Parmesan",
+          "description_en": "Bolognese | Tagliatelle | Parmesan",
+          "category": "COUNTER 2.1 Meat",
+          "price": "",
+          "price_2": null,
+          "allergens": {
+            "gluten": "Glutenhaltiges Getreide",
+            "schalenfruchte": "Schalenfrüchte und Schalenfruchterzeugnisse",
+            "milch": "Milch und Milcherzeugnisse",
+            "sellerie": "Sellerie und Sellerieerzeugnisse",
+            "schwefel": "Schwefeldioxid und Sulfide"
+          },
+          "attributes": "",
+          "nutrition": null,
+          "additives": [
+            {
+              "de": "Konservierungsstoff",
+              "en": "Preservatives"
+            },
+            {
+              "de": "Alkohol",
+              "en": "Alcohol"
+            }
+          ],
+          "co2_value": "1814.00",
+          "co2_rating": "B",
+          "print_order": "1"
+        },
+        {
+          "id": "12577705",
+          "item_id": "17552",
+          "recipe_id": "2931",
+          "description_de": "Zander | Kohlrabi-Gemüse | Kapernsauce",
+          "description_en": "Pike-Perch | Kohlrabi | Caper Sauce",
+          "category": "COUNTER 3.1 Fish",
+          "price": "",
+          "price_2": null,
+          "allergens": {
+            "fisch": "Fisch und Fischerzeugnisse",
+            "milch": "Milch und Milcherzeugnisse",
+            "sellerie": "Sellerie und Sellerieerzeugnisse"
+          },
+          "attributes": "",
+          "nutrition": null,
+          "additives": null,
+          "co2_value": "574.00",
+          "co2_rating": "A",
+          "print_order": "2"
+        },
+        {
+          "id": "12577706",
+          "item_id": "17554",
+          "recipe_id": "7303",
+          "description_de": "Pilz-Stroganoff | Gewürzgurken | Bandnudeln",
+          "description_en": "Mushroom Stroganoff | Pickles | Tagliatelle",
+          "category": "COUNTER 4.1 Vegi",
+          "price": "",
+          "price_2": null,
+          "allergens": {
+            "gluten": "Glutenhaltiges Getreide",
+            "schalenfruchte": "Schalenfrüchte und Schalenfruchterzeugnisse",
+            "soja": "Soja und Sojaerzeugnisse",
+            "schwefel": "Schwefeldioxid und Sulfide"
+          },
+          "attributes": {
+            "veganuary": "Veganuary"
+          },
+          "nutrition": null,
+          "additives": [
+            {
+              "de": "Süßungsmittel",
+              "en": "Sweetener"
+            },
+            {
+              "de": "Alkohol",
+              "en": "Alcohol"
+            }
+          ],
+          "co2_value": "613.00",
+          "co2_rating": "B",
+          "print_order": "3"
+        }
+      ],
+      "Abendessen": [
+        {
+          "id": "12577707",
+          "item_id": "17558",
+          "recipe_id": "8703",
+          "description_de": "Vegane Bibimbap | Sojasprossen | Zucchini",
+          "description_en": "Vegan Bibimbap | Soybean Sprouts | Zucchini",
+          "category": "DINNER BOWL_",
+          "price": "",
+          "price_2": null,
+          "allergens": {
+            "gluten": "Glutenhaltiges Getreide",
+            "soja": "Soja und Sojaerzeugnisse",
+            "sesam": "Sesamsamen und Sesamsamenerzeugnisse",
+            "schwefel": "Schwefeldioxid und Sulfide"
+          },
+          "attributes": {
+            "veganuary": "Veganuary"
+          },
+          "nutrition": null,
+          "additives": [
+            {
+              "de": "Süßungsmittel",
+              "en": "Sweetener"
+            },
+            {
+              "de": "Phenylalaninquelle",
+              "en": "Phenylalanine"
+            },
+            {
+              "de": "Konservierungsstoff",
+              "en": "Preservatives"
+            },
+            {
+              "de": "Alkohol",
+              "en": "Alcohol"
+            }
+          ],
+          "co2_value": "816.00",
+          "co2_rating": "A",
+          "print_order": "5"
+        },
+        {
+          "id": "12577709",
+          "item_id": "17560",
+          "recipe_id": "2931",
+          "description_de": "Zander | Kohlrabi-Gemüse | Kapernsauce",
+          "description_en": "Pike-Perch | Kohlrabi | Caper Sauce",
+          "category": "DINNER Fish_17:00-19:00",
+          "price": "",
+          "price_2": null,
+          "allergens": {
+            "fisch": "Fisch und Fischerzeugnisse",
+            "milch": "Milch und Milcherzeugnisse",
+            "sellerie": "Sellerie und Sellerieerzeugnisse"
+          },
+          "attributes": "",
+          "nutrition": null,
+          "additives": null,
+          "co2_value": "574.00",
+          "co2_rating": "A",
+          "print_order": "7"
+        },
+        {
+          "id": "12577711",
+          "item_id": "17561",
+          "recipe_id": "7303",
+          "description_de": "Pilz-Stroganoff | Gewürzgurken | Bandnudeln",
+          "description_en": "Mushroom Stroganoff | Pickles | Tagliatelle",
+          "category": "DINNER Vegi/Vegan_17:00-19:00",
+          "price": "",
+          "price_2": null,
+          "allergens": {
+            "gluten": "Glutenhaltiges Getreide",
+            "schalenfruchte": "Schalenfrüchte und Schalenfruchterzeugnisse",
+            "soja": "Soja und Sojaerzeugnisse",
+            "schwefel": "Schwefeldioxid und Sulfide"
+          },
+          "attributes": {
+            "veganuary": "Veganuary"
+          },
+          "nutrition": null,
+          "additives": [
+            {
+              "de": "Süßungsmittel",
+              "en": "Sweetener"
+            },
+            {
+              "de": "Alkohol",
+              "en": "Alcohol"
+            }
+          ],
+          "co2_value": "613.00",
           "co2_rating": "B",
           "print_order": "8"
         }
